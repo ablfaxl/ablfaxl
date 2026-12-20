@@ -18,7 +18,7 @@ Turning complex product requirements into scalable, intuitive, production-ready 
 
 <br/>
 
-[ Explore My Work ↗](https://ablfaxl.ir) &nbsp; · &nbsp; [ Let's Connect ↗](https://linkedin.com/in/abolfazl-taghavi)
+[ Explore My Work ↗](https://ablfaxl.ir) &nbsp; ·
 
 </div>
 
